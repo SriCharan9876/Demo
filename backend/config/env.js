@@ -1,0 +1,15 @@
+import dotenv from "dotenv";
+dotenv.config();
+
+export const {
+  PORT,
+  MONGODB_URI,
+  JWT_SECRET,
+  CLIENT_URL,
+  AIRTABLE_CLIENT_ID,
+  AIRTABLE_REDIRECT_URI,
+  AIRTABLE_API_BASE,
+  AIRTABLE_OAUTH_AUTH_URL,
+  AIRTABLE_OAUTH_TOKEN_URL,
+  AIRTABLE_WEBHOOK_SECRET
+} = process.env;
